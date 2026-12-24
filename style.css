@@ -639,3 +639,4 @@ dialog.film-open{width:min(860px,calc(100vw - 16px));max-width:none}
  .hud-top .hud-icon{width:auto;padding:0 12px!important}.hud-top .hud-nav button:first-child,.hud-top .hud-nav .hud-rules:has(span),.hud-top .hud-nav .hud-full,.hud-top .hud-drawer-toggle:has(span+span){width:42px;padding:0!important}
  .hud-top .hud-drawer-toggle{white-space:nowrap}
 }
+@media(min-width:751px) and (min-height:501px){#online .hud-status{top:48px;left:0;right:0;text-align:center}#online .hud-status .board-tracking{display:none}}
